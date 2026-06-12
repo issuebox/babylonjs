@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/issuebox/babylonjs#readme",
   "devDependencies": {
-    "@hapi/hapi": "^19.1.1",
+    "@hapi/hapi": "^21.4.9",
     "@hapi/inert": "^7.1.1"
   }
 }
